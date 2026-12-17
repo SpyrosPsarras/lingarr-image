@@ -3,9 +3,7 @@ name: build-lingarr
 on:
   push:
     branches: [main]
-    paths: ['images/lingarr/**', '.github/workflows/build-lingarr.yml']
   pull_request:
-    paths: ['images/lingarr/**', '.github/workflows/build-lingarr.yml']
   workflow_dispatch:
 
 permissions:
